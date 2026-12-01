@@ -1,0 +1,7 @@
+.aroe-crm.json
+.vercel/
+.taste-skill/
+.env
+.env.*
+*.log
+Thumbs.db
